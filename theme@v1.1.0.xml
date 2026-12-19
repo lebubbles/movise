@@ -7,7 +7,6 @@
     <title><data:blog.pageTitle/></title>
     <b:skin><![CDATA[
         /* ==========================================
-        movise v2.0.1
         Copyright (c) 2026 movise. Todos los derechos reservados.
         Plantilla de películas y series.
         Prohibida su venta, reventa o redistribución
@@ -1194,7 +1193,7 @@
         });
         //]]>
     </script>
-    <!-- Copyright (c) 2026 movise v2.0.1 -->
-    <div class='footer-copyright'>&#169; 2026 movise v2.0.1 - Todos los derechos reservados.</div>
+    <!-- Copyright (c) 2026 movise -->
+    <div class='footer-copyright'>&#169; 2026 movise - Todos los derechos reservados.</div>
 </body>
 </html>
