@@ -1,19 +1,21 @@
+<script>
 /* ==========================================
-   movise v2.0.1
-   Copyright (c) 2026 movise. Todos los derechos reservados.
-   Plantilla de entrada: Serie
+   movise
+   https://github.com/lebubbles/movise
    ========================================== */
 
-const title = "Título de la Serie";
-const alternative_titles = "Título Alternativo 1, Título Alternativo 2";
-const sinopsis = "Escribe aquí la sinopsis o descripción completa de la serie.";
-const poster = "https://image.tmdb.org/t/p/w500/TU_POSTER.jpg";
-const backdrop = "https://image.tmdb.org/t/p/original/TU_BACKDROP.jpg";
-const duration = "45m";
-const genres = ["Drama", "Romance", "Corea"];
+const tmdb_id = "307106";
+const tmdb_url = "https://www.themoviedb.org/tv/307106";
+const title = "Between Steps";
+const alternative_titles = "연애박사, Entre pasos: En busca de un sueño, Entre os Nossos Passos, Romance Expert, Yeon Aebagsa, Love Doctor, Doctor of Love";
+const sinopsis = "Minjae, un antiguo nadador que perdió una pierna debido a una enfermedad, lleva una vida tranquila y controlada mientras estudia un doctorado. Sin embargo, todo cambia cuando conoce a Yujin, una estudiante de máster que intenta empezar de nuevo tras perder el rumbo de su vida. En un laboratorio de robótica, surge entre ellos un romance apasionado, agridulce y lleno de ternura.";
+const poster = "https://image.tmdb.org/t/p/w500/guKx4FP8QYBsyGZchJp1BaXPCJl.jpg";
+const backdrop = "https://image.tmdb.org/t/p/w1280/wwSoLQrLyiXXUbRnZq1eWBbHaRR.jpg";
+const duration = "1h 10m";
+const genres = ["Drama", "Comedia", "Corea"];
 const category = "Serie";
-const rating = "9.0";
-const trailer = "https://www.youtube.com/embed/TU_TRAILER";
+const rating = "8.5";
+const trailer = "https://www.youtube.com/embed/9rYSMI9azZg";
 
 const seasons = [
     {
@@ -21,54 +23,173 @@ const seasons = [
         episodes: [
             {
                 episode: 1,
-                title: "Comienzo",
-                backdrop: "https://image.tmdb.org/t/p/w500/TU_EP1_BACKDROP.jpg",
+                title: "Episode 1",
+                duration: "1h 10m",
+                backdrop: "https://image.tmdb.org/t/p/w500/xZL2i9M1Ui5LW13i5s3poYoyyBS.jpg",
                 servers: [
                     {
                         server: "Streamwish",
-                        language: "1",
+                        language: "4",
                         type: "Sin anuncios",
-                        url: "https://tu-servidor.com/embed/t1-ep1-srv1"
-                    },
-                    {
-                        server: "Filemoon",
-                        language: "2",
-                        type: "Premium",
-                        url: "https://tu-servidor.com/embed/t1-ep1-srv2"
+                        url: ""
                     }
                 ]
             },
             {
                 episode: 2,
-                title: "El encuentro",
-                backdrop: "https://image.tmdb.org/t/p/w500/TU_EP2_BACKDROP.jpg",
+                title: "Episode 2",
+                duration: "1h 13m",
+                backdrop: "https://image.tmdb.org/t/p/w500/xYFZhhfTUwilt4UlO0AfkMV40Ws.jpg",
                 servers: [
                     {
                         server: "Streamwish",
-                        language: "1",
+                        language: "4",
                         type: "Sin anuncios",
-                        url: "https://tu-servidor.com/embed/t1-ep2-srv1"
+                        url: ""
                     }
                 ]
-            }
-        ]
-    },
-    {
-        season: 2,
-        episodes: [
+            },
             {
-                episode: 1,
-                title: "Nuevo ciclo",
-                backdrop: "https://image.tmdb.org/t/p/w500/TU_T2_EP1_BACKDROP.jpg",
+                episode: 3,
+                title: "Episode 3",
+                duration: "1h 10m",
+                backdrop: "https://image.tmdb.org/t/p/w500/mPAg671xAOWWza1ORWCAWClnUAG.jpg",
                 servers: [
                     {
                         server: "Streamwish",
-                        language: "3",
+                        language: "4",
                         type: "Sin anuncios",
-                        url: "https://tu-servidor.com/embed/t2-ep1-srv1"
+                        url: ""
+                    }
+                ]
+            },
+            {
+                episode: 4,
+                title: "Episode 4",
+                duration: "1h 14m",
+                backdrop: "https://image.tmdb.org/t/p/w500/vJJCU46XdteGESsaZKG3Xz5kuai.jpg",
+                servers: [
+                    {
+                        server: "Streamwish",
+                        language: "4",
+                        type: "Sin anuncios",
+                        url: ""
+                    }
+                ]
+            },
+            {
+                episode: 5,
+                title: "Episode 5",
+                duration: "1h 7m",
+                backdrop: "https://image.tmdb.org/t/p/w500/u7OckcRztUNAukPFDLJPq4Zaimn.jpg",
+                servers: [
+                    {
+                        server: "Streamwish",
+                        language: "4",
+                        type: "Sin anuncios",
+                        url: ""
+                    }
+                ]
+            },
+            {
+                episode: 6,
+                title: "Episode 6",
+                duration: "1h 7m",
+                backdrop: "https://image.tmdb.org/t/p/w500/feKmGTFBbreUiiq19hGb5qRIPIE.jpg",
+                servers: [
+                    {
+                        server: "Streamwish",
+                        language: "4",
+                        type: "Sin anuncios",
+                        url: ""
+                    }
+                ]
+            },
+            {
+                episode: 7,
+                title: "Episode 7",
+                duration: "1h 3m",
+                backdrop: "https://image.tmdb.org/t/p/w500/oc5bVnSU4MisCsMaWkyTnsVBZgR.jpg",
+                servers: [
+                    {
+                        server: "Streamwish",
+                        language: "4",
+                        type: "Sin anuncios",
+                        url: ""
+                    }
+                ]
+            },
+            {
+                episode: 8,
+                title: "Episode 8",
+                duration: "1h 3m",
+                backdrop: "https://image.tmdb.org/t/p/w500/5XFPLrI2ritxisEuvVQpEZ6JoRX.jpg",
+                servers: [
+                    {
+                        server: "Streamwish",
+                        language: "4",
+                        type: "Sin anuncios",
+                        url: ""
+                    }
+                ]
+            },
+            {
+                episode: 9,
+                title: "Episode 9",
+                duration: "1h 12m",
+                backdrop: "https://image.tmdb.org/t/p/w500/hnyJ0xQY1qphlBUNDUzMYXOwjkL.jpg",
+                servers: [
+                    {
+                        server: "Streamwish",
+                        language: "4",
+                        type: "Sin anuncios",
+                        url: ""
+                    }
+                ]
+            },
+            {
+                episode: 10,
+                title: "Episode 10",
+                duration: "1h 4m",
+                backdrop: "https://image.tmdb.org/t/p/w500/v71frYUq28YzeJeAoahFHZoMTBi.jpg",
+                servers: [
+                    {
+                        server: "Streamwish",
+                        language: "4",
+                        type: "Sin anuncios",
+                        url: ""
+                    }
+                ]
+            },
+            {
+                episode: 11,
+                title: "Episode 11",
+                duration: "1h 6m",
+                backdrop: "https://image.tmdb.org/t/p/w500/2X3vvwt46BQMbfFs3xXLzh4PwnW.jpg",
+                servers: [
+                    {
+                        server: "Streamwish",
+                        language: "4",
+                        type: "Sin anuncios",
+                        url: ""
+                    }
+                ]
+            },
+            {
+                episode: 12,
+                title: "Episode 12",
+                duration: "1h 16m",
+                backdrop: "https://image.tmdb.org/t/p/w500/ui0iDyI3Lwjn25FbUkt7iZ9SN7U.jpg",
+                servers: [
+                    {
+                        server: "Streamwish",
+                        language: "4",
+                        type: "Sin anuncios",
+                        url: ""
                     }
                 ]
             }
         ]
     }
 ];
+</script>

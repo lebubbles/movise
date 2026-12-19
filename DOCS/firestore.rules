@@ -1,0 +1,23 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    function validUserData() {
+      return request.resource.data.keys().hasAll(['usuario', 'favoritos'])
+        && request.resource.data.keys().hasOnly(['usuario', 'favoritos', 'fotoPerfil'])
+        && request.resource.data.usuario is string
+        && request.resource.data.favoritos is list
+        && (!('fotoPerfil' in request.resource.data)
+          || request.resource.data.fotoPerfil is string);
+    }
+
+    match /users/{uid} {
+      allow get: if isOwner(uid);
+      allow create, update: if isOwner(uid) && validUserData();
+    }
+  }
+}
